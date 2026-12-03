@@ -1,50 +1,54 @@
-<!DOCTYPE html>
+<!<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Conectahup</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConectaHub | Todas tus redes en un solo lugar</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#f4f6f8;color:#222}
-header{background:#0d6efd;color:white;padding:20px;text-align:center}
-header h1{font-size:36px}
-nav{background:#084298;padding:12px;text-align:center}
-nav a{color:white;text-decoration:none;margin:0 12px;font-weight:bold}
-.hero{padding:60px 20px;text-align:center;background:white}
-.hero h2{font-size:32px;margin-bottom:15px}
-.hero p{font-size:18px;margin-bottom:25px}
-.btn{display:inline-block;background:#0d6efd;color:white;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold}
-section{max-width:1000px;margin:auto;padding:40px 20px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:white;padding:25px;border-radius:15px;box-shadow:0 2px 10px rgba(0,0,0,.1);text-align:center}
-.card h3{color:#0d6efd;margin-bottom:10px}
-footer{background:#222;color:white;text-align:center;padding:25px}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#172033;background:#f6f8ff}
+header{padding:20px 6%;display:flex;justify-content:space-between;align-items:center;background:white}
+.logo{font-size:28px;font-weight:bold}.logo span{color:#2563eb}
+.hero{text-align:center;padding:70px 20px;background:linear-gradient(135deg,#2563eb,#9333ea);color:white}
+.hero h1{font-size:48px;margin:10px 0}.hero p{font-size:20px;max-width:700px;margin:auto}
+.btn{display:inline-block;margin-top:28px;background:white;color:#2563eb;padding:15px 28px;border-radius:30px;text-decoration:none;font-weight:bold}
+section{padding:55px 6%;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:1050px;margin:auto}
+.card{background:white;padding:28px;border-radius:20px;box-shadow:0 8px 25px #0001}
+.icon{font-size:42px}
+form{max-width:520px;margin:auto;background:white;padding:30px;border-radius:20px;box-shadow:0 8px 25px #0001}
+input{width:100%;padding:14px;margin:8px 0;border:1px solid #ccc;border-radius:10px}
+button{width:100%;padding:15px;border:0;border-radius:10px;background:#2563eb;color:white;font-size:17px;font-weight:bold}
+footer{text-align:center;padding:25px;background:#172033;color:white}
 </style>
 </head>
 <body>
-
 <header>
-<h1>Conectahup</h1>
-<p>Conectando personas y oportunidades</p>
+<div class="logo">Conecta<span>Hub</span></div>
+<div>WhatsApp · Facebook · Instagram</div>
 </header>
-
-<nav>
-<a href="#inicio">Inicio</a>
-<a href="#servicios">Servicios</a>
-<a href="#nosotros">Nosotros</a>
-<a href="#contacto">Contacto</a>
-</nav>
-
-<div class="hero" id="inicio">
-<h2>Bienvenido a Conectahup</h2>
-<p>Tu plataforma para conectar, descubrir y crecer.</p>
-<a class="btn" href="#servicios">Empezar ahora</a>
+<div class="hero">
+<h1>Todas tus redes en un solo lugar</h1>
+<p>Responde mensajes, publica contenido y revisa tus estadísticas sin cambiar de aplicación.</p>
+<a class="btn" href="#registro">Quiero probarla</a>
 </div>
-
-<section id="servicios">
-<h2 style="text-align:center;margin-bottom:25px">Nuestros servicios</h2>
+<section>
+<h2>¿Qué podrás hacer?</h2>
 <div class="cards">
-<div class="card">
-<h3>Conexión</h3>
-<p>￼Enter
+<div class="card"><div class="icon">💬</div><h3>Mensajes unificados</h3><p>Lee y responde desde una sola bandeja.</p></div>
+<div class="card"><div class="icon">🚀</div><h3>Publicación múltiple</h3><p>Publica el mismo contenido en todas tus redes.</p></div>
+<div class="card"><div class="icon">📊</div><h3>Estadísticas</h3><p>Consulta alcance, mensajes e interacciones.</p></div>
+<div class="card"><div class="icon">⏰</div><h3>Ahorra tiempo</h3><p>Gestiona tu negocio de forma más rápida y ordenada.</p></div>
+</div>
+</section>
+<section id="registro">
+<h2>Únete a la lista de espera</h2>
+<form onsubmit="event.preventDefault();alert('Gracias. Te avisaremos cuando ConectaHub esté disponible.')">
+<input type="text" placeholder="Tu nombre" required>
+<input type="email" placeholder="Tu correo electrónico" required>
+<input type="text" placeholder="Nombre de tu negocio">
+<button>Registrarme gratis</button>
+</form>
+</section>
+<footer>© 2026 ConectaHub · Creado para emprendedores y negocios</footer>
+</body>
+</html>￼
